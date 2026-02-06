@@ -1,0 +1,4 @@
+com/carddemo/model/TranRefParsersTest.class
+com/carddemo/util/PackedDecimalTest.class
+com/carddemo/model/TranTypeCatgParseTest.class
+com/carddemo/util/ZonedDecimalTest.class

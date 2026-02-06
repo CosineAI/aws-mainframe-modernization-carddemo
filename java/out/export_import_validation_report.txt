@@ -1,0 +1,15 @@
+-- CUSTDATA --
+Differences: 0
+
+-- CARDXREF --
+Differences: 0
+
+-- CARDDATA --
+Differences: 0
+
+-- ACCTDATA --
+Differences: 0
+
+-- TRANFILE --
+Differences: 0
+
