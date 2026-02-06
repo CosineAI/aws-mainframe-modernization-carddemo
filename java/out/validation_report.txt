@@ -1,0 +1,3 @@
+Posting validation OK
+Accounts validated: 50
+Tcat keys validated: 99
